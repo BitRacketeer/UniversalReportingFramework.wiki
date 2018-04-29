@@ -21,6 +21,6 @@ The goal is to make implementing reporting as simple as inheriting a base class.
 
 This is my first open-source project, so please don't bite.  Help me learn and improve.
 
-To that extent, I've given the project an unofficial name of Imhotep, after a revered scribe in Ancient Egypt.  Imhotep who was eventually equated with Thoth, the god of architecture, mathematics and medicine, and patron of scribes - the reporters of their day.
+To that extent, I've given the project an unofficial name of Imhotep, after a revered scribe in Ancient Egypt.  Imhotep means "the one who comes in peace".  As his legend grew, he was eventually equated with Thoth, the god of architecture, mathematics and medicine, and patron of scribes - the reporters of their day.
 
 NOTE: I've searched the internet and so far have not found any open-source projects that attempt this.  I'm surprised not to have found anything.  If I'm wrong, please point me in the right direction.
