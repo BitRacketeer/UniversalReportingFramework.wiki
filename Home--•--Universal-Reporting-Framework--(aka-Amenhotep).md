@@ -13,9 +13,9 @@ The idea is simple:
 * `SaveReports()` then saves the Report object to whichever destinations are required: files, emails, databases, the web, etc.
 * Saving to NoSQL means that any object can be saved, automatically, without the need for arduous schema-creation in SQL.  Collections are created on-the-fly from ReportTable names and then fields and properties are fed in.
 * We distinguish three broad classes of fields & properties, each of which needs handling separately
-    1. Simple Types: single-valued items that can be stored in a single database or report field
-    1. Complex Types: classes and structures that contain multiple fields & properties, each of which needs its own report field or database column entry
-    1. Enumerable Types: arrays, lists, dictionaries and any other collection that map to repeating report rows or database rows
+    1. **Simple Types**: single-valued items that can be stored in a single database or report field
+    1. **Complex Types**: classes and structures that contain multiple fields & properties, each of which needs its own report field or database column entry
+    1. **Enumerable Types**: arrays, lists, dictionaries and any other collection that map to repeating report rows or database rows
 
 The goal is to make implementing reporting as simple as inheriting a base class.  Everyone's contributions will be welcome.
 
