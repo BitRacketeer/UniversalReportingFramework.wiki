@@ -16,6 +16,7 @@ The idea is simple:
     1. **Simple Types**: single-valued items that can be stored in a single database or report field
     1. **Complex Types**: classes and structures that contain multiple fields & properties, each of which needs its own report field or database column entry
     1. **Enumerable Types**: arrays, lists, dictionaries and any other collection that map to repeating report rows or database rows
+* Each field or property may itself be a Complex Type or Enumerable Type, which can be tricky to handle with flat-file or email formats.  However NoSQL provides a neat solution, where nested types can be stored in fresh tables that are created on-the-fly.
 
 The goal is to make implementing reporting as simple as inheriting a base class.  Everyone's contributions will be welcome.
 
